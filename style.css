@@ -1,0 +1,23 @@
+* {
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+
+html,
+body {
+height: 100%;
+width: 100%;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+}
+
+h3{
+    color: chartreuse;
+    font-family: monospace
+}
