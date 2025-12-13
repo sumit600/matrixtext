@@ -2,12 +2,23 @@ let h3 = document.querySelector("h3")
 
 let text = h3.innerText
 
-const char = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
+let characters = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
 
+let iteration = 0
 setInterval(function(){
-    console.log("hello");
+   let str = text.split("").map(function(char,index){
+    if (index< iteration){
+        return char
+    }
+        return characters.split("")[Math.floor(Math.random()*52)]
+    }).join("")
+    h3.innerText = str
+
+    iteration+= 0.2
     
-},3000)
+    
+    
+},70)
 
 
 
